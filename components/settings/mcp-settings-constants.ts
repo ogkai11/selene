@@ -108,6 +108,23 @@ export const PREBUILT_TEMPLATES: MCPTemplate[] = [
     difficulty: "Medium",
   },
   {
+    id: "floo",
+    name: "Floo",
+    description: "Build and run production web apps with your agent",
+    config: {
+      type: "http",
+      url: "https://api.getfloo.com/mcp",
+      headers: {
+        Authorization: "Bearer ${FLOO_KEY}",
+      },
+    },
+    requiredEnv: ["FLOO_KEY"],
+    setupInstructions:
+      "Get a Floo API key from https://getfloo.com and paste it as FLOO_KEY. Docs: https://getfloo.com/docs/guides/mcp",
+    authType: "API key header",
+    difficulty: "Easy",
+  },
+  {
     id: "assistant-ui",
     name: "Assistant UI Docs",
     description: "Search Assistant UI documentation",

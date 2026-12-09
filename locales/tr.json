@@ -3307,6 +3307,11 @@
           "name": "Supabase",
           "description": "Supabase proje verilerini ve API'lerini yönet"
         },
+        "floo": {
+          "name": "Floo",
+          "description": "Ajanınızla production web uygulamaları oluşturun ve çalıştırın",
+          "setup": "https://getfloo.com adresinden bir Floo API anahtarı alın ve FLOO_KEY olarak yapıştırın. Belgeler: https://getfloo.com/docs/guides/mcp"
+        },
         "assistant-ui": {
           "name": "Assistant UI Belgeleri",
           "description": "Assistant UI belgelerinde ara"

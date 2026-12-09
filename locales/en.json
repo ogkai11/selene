@@ -2698,6 +2698,11 @@
           "name": "Supabase",
           "description": "Manage Supabase project data and APIs"
         },
+        "floo": {
+          "name": "Floo",
+          "description": "Build and run production web apps with your agent",
+          "setup": "Get a Floo API key from https://getfloo.com and paste it as FLOO_KEY. Docs: https://getfloo.com/docs/guides/mcp"
+        },
         "assistant-ui": {
           "name": "Assistant UI Docs",
           "description": "Search Assistant UI documentation"
