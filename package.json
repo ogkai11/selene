@@ -157,7 +157,7 @@
     "gpt-tokenizer": "^3.4.0",
     "grammy": "^1.35.1",
     "gray-matter": "^4.0.3",
-    "jsdom": "^26.0.0",
+    "jsdom": "^31.3.0",
     "json-schema": "^0.4.0",
     "jszip": "^3.10.1",
     "lru-cache": "^11.2.4",
